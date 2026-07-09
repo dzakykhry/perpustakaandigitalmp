@@ -1,6 +1,3 @@
-# ![Library Icon](https://img.icons8.com/cotton/32/000000/library.png) Library Management System
-
-![DEMO](images/DEMO.gif)
 
 ## 👥 Tim Pengembang
 
